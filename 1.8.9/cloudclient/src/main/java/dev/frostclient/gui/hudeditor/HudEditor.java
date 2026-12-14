@@ -92,8 +92,8 @@ public class HudEditor extends GuiScreen {
         animateLogo.update();
         GLHelper.startScissor(0, height / 2 - 78, width, 73);
         Frost.INSTANCE.fontHelper.size40.drawString(
-                "Frost Client",
-                width / 2f - Frost.INSTANCE.fontHelper.size40.getStringWidth("Frost Client") / 2f,
+                "YoruzenV2",
+                width / 2f - Frost.INSTANCE.fontHelper.size40.getStringWidth("YoruzenV2") / 2f,
                 height / 2f + 36 - animateLogo.getValueI(),
                 color
         );
