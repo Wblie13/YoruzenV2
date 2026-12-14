@@ -1,4 +1,4 @@
-name: Build FrostClient
+name: Build YoruzenV2
 
 on:
   push:
@@ -34,7 +34,7 @@ jobs:
       - name: Upload compiled jar
         uses: actions/upload-artifact@v4
         with:
-          name: FrostClient-${{ matrix.version }}
+          name: YoruzenV2-${{ matrix.version }}
           path: |
             ${{ matrix.version }}/cloudclient/build/libs/*.jar
             !${{ matrix.version }}/cloudclient/build/libs/*-sources.jar
