@@ -100,18 +100,18 @@ public class TitleScreen extends Panorama {
 
     private void drawLogo() {
         GlyphPageFontRenderer fontRenderer = Frost.INSTANCE.fontHelper.size40;
-        fontRenderer.drawString("Frost Client", width / 2f - fontRenderer.getStringWidth("Frost Client") / 2f, height / 2f - 27.5f, -1);
+        fontRenderer.drawString("YoruzenV2", width / 2f - fontRenderer.getStringWidth("YoruzenV2") / 2f, height / 2f - 27.5f, -1);
         Helper2D.drawPicture(width / 2 - 30, height / 2 - 98, 60, 60, -1, "frostlogo.png");
     }
 
     /**
-     * Draws the "Frost Client" Text and Mojang Copyright Notice on the bottom
+     * Draws the "YoruzenV2" Text and Mojang Copyright Notice on the bottom
      */
 
     private void drawCopyright() {
         GlyphPageFontRenderer fontRenderer = Frost.INSTANCE.fontHelper.size20;
         String copyright = "Copyright Mojang Studios. Do not distribute!";
-        String text = "Frost Client " + Frost.modVersion;
+        String text = "YoruzenV2 " + Frost.modVersion;
         fontRenderer.drawString(copyright, width - fontRenderer.getStringWidth(copyright) - 2, height - fontRenderer.getFontHeight(), 0x50ffffff);
         fontRenderer.drawString(text, 4, height - fontRenderer.getFontHeight(), 0x50ffffff);
     }
